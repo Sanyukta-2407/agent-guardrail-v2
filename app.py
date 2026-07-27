@@ -43,7 +43,7 @@ def setup_files():
     )
 
 
-setup_files()
+#setup_files()
 
 
 class ToolRequest(BaseModel):
